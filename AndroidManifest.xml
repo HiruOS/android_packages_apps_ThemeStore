@@ -3,7 +3,7 @@
      SPDX-FileCopyrightText: crDroid Android Project
      SPDX-License-Identifier: Apache-2.0
 -->
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+<manifest xmlns:tools="http://schemas.android.com/tools" xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.crdroid.themestore"
     android:sharedUserId="android.uid.system">
 
@@ -12,10 +12,10 @@
     <uses-permission android:name="android.permission.INTERNET" />
 
     <application
-        android:icon="@mipmap/ic_launcher"
+        android:icon="@mipmap/hiru_ic_launcher"
         android:label="@string/themestore_app_name"
         android:supportsRtl="true"
-        android:theme="@style/Theme.SubSettingsBase">
+        android:theme="@style/Theme.SubSettingsBase" tools:replace="android:icon">
 
         <!-- Opened from Evolver, which shares the system uid. -->
         <activity
